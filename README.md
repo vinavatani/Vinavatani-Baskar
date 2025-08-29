@@ -38,7 +38,7 @@ Intrigued? Let’s connect! Whether it’s a deep dive into cybersecurity trends
 
 ## 🌟 Fun Facts
 
-- 🎤 Experienced emcee and event host—comfortable on stage and under pressure!
+- 🎤 Experienced emcee and event host, comfortable on stage and under pressure!
 - 🧩 Love a good puzzle, especially if it involves threat analysis!
 - 🔄 Lifelong learner, always striving to stay ahead in the ever-changing world of cybersecurity.
 
